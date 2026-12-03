@@ -195,7 +195,7 @@ Discover source-recorded MCP servers, build task-based workflows, generate clien
 
 ## Tech Stack
 
-`mcp` `model-context-protocol` `codex` `claude-code` `cursor` `ai-agents` `developer-tools` `configuration`
+`MCP` `Model Context Protocol` `Codex` `Claude Code` `Cursor` `Developer Tools`
 
 ---
 
